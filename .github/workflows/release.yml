@@ -18,6 +18,16 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Download ASAR
+        uses: dawidd6/action-download-artifact@v11
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          workflow: build-asar.yml
+          branch: main
+          workflow_conclusion: success
+          name: asar
+          path: downloaded/asar
+
       - name: Download AddmusicK
         uses: dawidd6/action-download-artifact@v11
         with:

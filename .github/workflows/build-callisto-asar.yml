@@ -1,4 +1,4 @@
-name: Build ASAR
+name: Build Callisto ASAR
 
 on:
   push:
